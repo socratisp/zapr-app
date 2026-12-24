@@ -3,18 +3,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/socratisp/zapr-issues/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/socratisp/zapr-issues?style=flat-square&label=version&color=ffb020&labelColor=14171d"></a>
-  <a href="https://github.com/socratisp/zapr-issues/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/socratisp/zapr-issues/total?style=flat-square&label=downloads&color=ffb020&labelColor=14171d"></a>
-  <a href="https://github.com/socratisp/zapr-issues/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/socratisp/zapr-issues?style=flat-square&label=stars&color=ffb020&labelColor=14171d"></a>
-  <a href="https://github.com/socratisp/zapr-issues/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/socratisp/zapr-issues?style=flat-square&label=issues&color=2a303b&labelColor=14171d"></a>
+  <a href="https://github.com/socratisp/zapr-app/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/socratisp/zapr-app?style=flat-square&label=version&color=ffb020&labelColor=14171d"></a>
+  <a href="https://github.com/socratisp/zapr-app/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/socratisp/zapr-app/total?style=flat-square&label=downloads&color=ffb020&labelColor=14171d"></a>
+  <a href="https://github.com/socratisp/zapr-app/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/socratisp/zapr-app?style=flat-square&label=stars&color=ffb020&labelColor=14171d"></a>
+  <a href="https://github.com/socratisp/zapr-app/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/socratisp/zapr-app?style=flat-square&label=issues&color=2a303b&labelColor=14171d"></a>
   <img alt="Android TV and phones, Android 10 or newer" src="https://img.shields.io/badge/Android%20TV%20%2B%20phones-Android%2010%2B-2a303b?style=flat-square&labelColor=14171d">
   <img alt="Free" src="https://img.shields.io/badge/price-free-2a303b?style=flat-square&labelColor=14171d">
 </p>
 
 <h3 align="center">
-  <a href="https://github.com/socratisp/zapr-issues/releases/latest/download/zapr-tv.apk">Download for Android TV</a>
+  <a href="https://github.com/socratisp/zapr-app/releases/latest/download/zapr-tv.apk">Download for Android TV</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/socratisp/zapr-issues/releases/latest/download/zapr-phone.apk">Download for phone</a>
+  <a href="https://github.com/socratisp/zapr-app/releases/latest/download/zapr-phone.apk">Download for phone</a>
   &nbsp;·&nbsp;
   <a href="https://zapr.socratisp.com">Website</a>
 </h3>
@@ -82,7 +82,7 @@ If you like it, a ⭐ on this repository helps other people find it.
 3. Allow Downloader to install apps when asked, then choose **Install**.
 4. Open Zapr and sign in with your provider's M3U link or Xtream Codes details.
 
-**Android phone**: open [the phone download](https://github.com/socratisp/zapr-issues/releases/latest/download/zapr-phone.apk)
+**Android phone**: open [the phone download](https://github.com/socratisp/zapr-app/releases/latest/download/zapr-phone.apk)
 on the phone, open the file and choose **Install**.
 
 Both need Android 10 or newer. More help and questions: [zapr.socratisp.com](https://zapr.socratisp.com).
@@ -94,10 +94,10 @@ Both need Android 10 or newer. More help and questions: [zapr.socratisp.com](htt
 
 This repository is Zapr's public bug tracker; the app's source code isn't published here.
 
-1. Check the [open issues](https://github.com/socratisp/zapr-issues/issues) first; if yours is there, add what's
+1. Check the [open issues](https://github.com/socratisp/zapr-app/issues) first; if yours is there, add what's
    different about your case.
-2. Otherwise, open a [bug report](https://github.com/socratisp/zapr-issues/issues/new?template=bug.yml) or a
-   [suggestion](https://github.com/socratisp/zapr-issues/issues/new?template=idea.yml). Say what you pressed, what you
+2. Otherwise, open a [bug report](https://github.com/socratisp/zapr-app/issues/new?template=bug.yml) or a
+   [suggestion](https://github.com/socratisp/zapr-app/issues/new?template=idea.yml). Say what you pressed, what you
    expected and what happened. The version is in Zapr's **Settings → About**.
 
 **Never post your login.** Leave out your provider's server address, username and password, in the text and in
