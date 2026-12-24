@@ -111,6 +111,6 @@ Questions about a provider's channels, streams or subscription go to that provid
 ---
 
 <p align="center">
-  Built by <a href="https://socratisp.com">Socratis Papasocratous</a>, who designs and builds apps for clients.
+  Built by <a href="https://socratisp.com">Sokratis Papasokratous</a>, who designs and builds apps for clients.
   <a href="https://socratisp.com/contact">Work with me</a>.
 </p>
