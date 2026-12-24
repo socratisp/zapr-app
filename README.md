@@ -11,6 +11,8 @@
   <img alt="Free" src="https://img.shields.io/badge/price-free-2a303b?style=flat-square&labelColor=14171d">
 </p>
 
+<p align="center"><b>On Android TV: open the Downloader app and enter the code <code>4947373</code></b></p>
+
 <h3 align="center">
   <a href="https://github.com/socratisp/zapr-app/releases/latest/download/zapr-tv.apk">Download for Android TV</a>
   &nbsp;·&nbsp;
@@ -78,7 +80,7 @@ If you like it, a ⭐ on this repository helps other people find it.
 
 **Android TV / Google TV**
 1. Install **Downloader** (by AFTVnews) from the TV's Play Store.
-2. In Downloader, type `zapr.socratisp.com/tv` and press OK.
+2. In Downloader, enter the code **`4947373`** (or type `zapr.socratisp.com/tv`) and press Go.
 3. Allow Downloader to install apps when asked, then choose **Install**.
 4. Open Zapr and sign in with your provider's M3U link or Xtream Codes details.
 
