@@ -1,0 +1,21 @@
+name: Suggestion
+description: An idea that would make Zapr better.
+labels: ["idea"]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - Android TV / Google TV
+        - Android phone
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Zapr to do?
+      description: And what you're trying to get done with it.
+    validations:
+      required: true

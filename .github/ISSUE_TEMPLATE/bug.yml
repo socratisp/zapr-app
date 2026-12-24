@@ -1,0 +1,61 @@
+name: Bug report
+description: Something in Zapr doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Never include your provider's server address, username or password** (issues are public, screenshots too).
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - Android TV / Google TV
+        - Android phone
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Zapr version
+      description: Settings → About.
+      placeholder: "0.0.310"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      placeholder: "Metz 43 MUD7000Z, Android 11"
+    validations:
+      required: true
+  - type: dropdown
+    id: login
+    attributes:
+      label: How do you sign in?
+      options:
+        - Xtream Codes login
+        - M3U link
+        - Not sure
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: The screen you were on and the buttons you pressed, in order.
+      placeholder: |
+        1. Opened Movies
+        2. Pressed Back twice
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: How often it happens, a photo of the screen (without login details), or the text of Zapr's crash screen.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Zapr website and downloads
+    url: https://zapr.socratisp.com
+    about: Install steps, questions and the privacy policy.
+  - name: Work with the developer
+    url: https://socratisp.com/contact
+    about: For app projects, not bug reports.
