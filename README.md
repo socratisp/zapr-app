@@ -72,7 +72,7 @@ If you like it, a ⭐ on this repository helps other people find it.
 - Picture-in-picture: press Home and it keeps playing in a small window
 
 **Everywhere**
-- No account, no ads, no analytics: your login and history stay on the device
+- No account, no ads: your login and history stay on the device
 - Updates itself: about once a day it checks for a new version and offers it
 - Refreshes your provider's lists daily in the background without freezing the screens
 
